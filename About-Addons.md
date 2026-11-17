@@ -1,5 +1,3 @@
-# About Addons
-
 Toolbox Addons are separate processes that provide additional views in the Toolbox TUI. An Addon can display text or a structured layout with panels, tables, and buttons, and can request toast notifications.
 
 ## Install and manage Addons
